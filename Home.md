@@ -1,19 +1,25 @@
+# Done
 
 - [x] add screenshot to readme
-- [ ] setup commitlint
-- [ ] add countdown which shows how many seconds left till next update
 - [x] config page with hint for apiToken as GET parameter
 - [x] review circleCi configuration
-- [ ] option to not color whole tr line
-- [ ] add CONTRIBUTION files
-- [ ] add PR Request Template
-- [ ] add Issue Request Template
-- [ ] customizable columns
 - [x] optional grouping of workflows
-- [ ] list of repo/branchnames in config which are listed as bootstrap-cards to monitor specific repo’s states
-- [ ] dark mode
-- [ ] dark mode switch in config
-- [ ] auto-dark mode when sun is down in timezone
-- [ ] footer with version
-- [ ] footer with github link
-- [ ] switch from `ng serve` to dist http-server
+- [x] docs: add Issue Request Template
+- [x] docs: add Pull Request Template
+
+# In development
+
+# Planned
+
+Planned features and fixes. Roughly ordered by priority.
+
+- [ ] build from `ng serve` to dist http-server
+- [ ] feat: application version & github link in footer
+- [ ] feat: countdown which shows how many seconds left till next update
+- [ ] config: enable/disable coloring of whole table line with build/workflow status
+- [ ] docs: add CONTRIBUTION guide
+- [ ] config: enable/disable specific columns
+- [ ] config: list of repositories & branches which should not be shown
+- [ ] design: dark mode
+- [ ] config: dark mode on / off
+- [ ] config: automatic dark mode depending on time of day
