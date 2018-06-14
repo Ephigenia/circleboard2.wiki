@@ -6,6 +6,9 @@
 - [x] optional grouping of workflows
 - [x] docs: add Issue Request Template
 - [x] docs: add Pull Request Template
+- [x] build from `ng serve` to dist http-server
+- [x] feat: application version & github link in footer
+- [x] gitlab support (alpha3)
 
 # In development
 
@@ -13,8 +16,6 @@
 
 Planned features and fixes. Roughly ordered by priority.
 
-- [ ] build from `ng serve` to dist http-server
-- [ ] feat: application version & github link in footer
 - [ ] feat: countdown which shows how many seconds left till next update
 - [ ] config: enable/disable coloring of whole table line with build/workflow status
 - [ ] docs: add CONTRIBUTION guide
